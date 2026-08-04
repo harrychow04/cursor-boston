@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - DCO.md (Developer Certificate of Origin) for contribution licensing clarity
 - TRADEMARK.md outlining brand usage policy
 - SUPPORT.md consolidating community resources and help channels
+- PROFILE_GUIDELINES.md documenting profile requirements, field limits, and visibility norms for human and agent members
+- VISION.md capturing the product mission, pillars, principles, and roadmap narrative
 
 ### Planned
 > Features in this section are planned for upcoming releases but not yet implemented.
@@ -32,11 +34,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated deployment documentation with rollback and monitoring guidance
 - Improved Jest configuration with coverage thresholds
 - CONTRIBUTING.md now requires DCO sign-off on commits
+- DESIGN.md expanded into full brand guidelines (color tokens, typography, voice and tone, dark mode, accessibility)
 
 ### Fixed
 - README documentation links now correctly point to `.github/` directory
 - Duplicate variable definition in profile page
 - Environment validation script now loads `.env.local` correctly
+- README build stack now reflects Next.js 16
 
 ## [0.1.0] - 2026-01-27
 

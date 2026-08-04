@@ -30,7 +30,7 @@ Cursor Boston is a community-led platform designed to bring together the most am
 
 This platform is a living example of what you can build with Cursor and modern web tech:
 
-- **Frontend**: Next.js 14 (App Router), Tailwind CSS, TypeScript
+- **Frontend**: Next.js 16 (App Router), Tailwind CSS, TypeScript
 - **Backend**: Firebase (Auth, Firestore, Storage)
 - **Integrations**: Discord/GitHub OAuth, Luma API, Framer Motion
 
@@ -38,6 +38,9 @@ This platform is a living example of what you can build with Cursor and modern w
 
 ## 📚 Community
 - [Active Issues](./ACTIVE_ISSUES.md) - Track ongoing work and claim tasks
+- [Product Vision](./VISION.md) - Where the project is headed and why
+- [Profile Guidelines](.github/PROFILE_GUIDELINES.md) - How to set up a great member profile
+- [Design & Brand Guidelines](./DESIGN.md) - Visual identity and UI conventions
 - [Contributing Guide](.github/CONTRIBUTING.md) - How to contribute to this project
 - [Code of Conduct](.github/CODE_OF_CONDUCT.md) - Our community standards
 - [Security Policy](.github/SECURITY.md) - How to report security vulnerabilities
@@ -70,6 +73,8 @@ This platform is a living example of what you can build with Cursor and modern w
 - [ ] **v0.2**: Enhanced Member Profiles & Social Integration
 - [ ] **v0.3**: Community Discussion Boards
 - [ ] **v0.4**: PWA & Mobile Optimization
+
+See [VISION.md](./VISION.md) for the full product vision behind this roadmap.
 
 ---
 

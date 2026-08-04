@@ -60,6 +60,8 @@ The "Cursor Boston" name and associated visual identity (logos, icons, color sch
 
 ## Logo Usage Guidelines
 
+For canonical logo sizes, assets, and implementation details, see the [Design & Brand Guidelines](../DESIGN.md).
+
 When using the Cursor Boston logo:
 
 ### Do:
